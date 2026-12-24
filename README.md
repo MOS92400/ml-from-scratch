@@ -1,5 +1,8 @@
 # Machine learning from scratch
 
+[![tests](https://github.com/MOS92400/ml-from-scratch/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/ml-from-scratch/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Four classifiers written in plain Python, with no libraries at all, so you can read every
 line and see what the algorithm actually does. This is the project a machine learning
 course asks for: run several models on several datasets and say which one fits what.
@@ -54,4 +57,14 @@ does fail on the rings while a tree does not.
 Two classes only, small data, and loops instead of matrices, so it is slow on anything real.
 For real work use scikit-learn. This is here to show what scikit-learn is doing inside.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Machine learning.
+Written in plain Python with no dependencies, so it runs anywhere Python runs.
+
+**Keywords:** machine learning from scratch, k nearest neighbours, logistic regression, decision tree, random forest, cross validation, precision recall, no numpy, pure python.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
